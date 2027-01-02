@@ -1,0 +1,18 @@
+{
+  "slug": "qvac",
+  "name": "QVAC",
+  "category": "app",
+  "website": "https://docs.qvac.tether.io",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2027-01-01"
+    }
+  ],
+  "files": {
+    "mark-light.svg": {},
+    "wordmark-light.svg": {}
+  }
+}

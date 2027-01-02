@@ -1,0 +1,17 @@
+{
+  "slug": "uncensuredai",
+  "name": "UncensuredAI",
+  "category": "provider",
+  "website": "https://uncensuredai.com",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2027-01-01"
+    }
+  ],
+  "files": {
+    "mark-light.svg": {}
+  }
+}

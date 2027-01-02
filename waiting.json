@@ -1640,14 +1640,6 @@
     "issue": null
   },
   {
-    "slug": "sokkan",
-    "name": "SOKKAN Router",
-    "category": "gateway",
-    "website": "https://router.sokkan.ch",
-    "state": "Pull request open",
-    "issue": null
-  },
-  {
     "slug": "sparrowcodes",
     "name": "SparrowCodes",
     "category": "gateway",

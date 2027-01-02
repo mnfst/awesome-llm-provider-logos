@@ -1,0 +1,20 @@
+{
+  "slug": "entrim",
+  "name": "Entrim",
+  "category": "provider",
+  "website": "https://docs.entrim.ai",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2027-01-01"
+    }
+  ],
+  "files": {
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {},
+    "mark-dark.svg": {},
+    "mark-light.svg": {}
+  }
+}

@@ -230,7 +230,6 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [SaladCloud AI Gateway](https://docs.salad.com) | Not tried yet |  |
 | [SandBase](https://www.sandbase.ai) | Not tried yet |  |
 | [SayGM](https://saygm.com) | Not tried yet |  |
-| [SOKKAN Router](https://router.sokkan.ch) | Pull request open |  |
 | [SparrowCodes](https://sparrowcodes.com) | Not tried yet |  |
 | [Synthorai](https://synthorai.io) | Pull request open |  |
 | [TeamoRouter](https://teamorouter.com) | Not tried yet |  |

@@ -1,0 +1,18 @@
+{
+  "slug": "abliteration-ai",
+  "name": "abliteration.ai",
+  "category": "provider",
+  "website": "https://docs.abliteration.ai",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2027-01-01"
+    }
+  ],
+  "files": {
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {}
+  }
+}

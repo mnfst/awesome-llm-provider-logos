@@ -1,0 +1,18 @@
+{
+  "slug": "synthorai",
+  "name": "Synthorai",
+  "category": "gateway",
+  "website": "https://synthorai.io",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2027-01-01"
+    }
+  ],
+  "files": {
+    "mark-dark.svg": {},
+    "mark-light.svg": {}
+  }
+}
