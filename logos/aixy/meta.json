@@ -1,0 +1,18 @@
+{
+  "slug": "aixy",
+  "name": "Aixy",
+  "category": "gateway",
+  "website": "https://docs.aixy-gateway.com",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2027-01-02"
+    }
+  ],
+  "files": {
+    "mark-dark.svg": {},
+    "mark-light.svg": {}
+  }
+}
