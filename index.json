@@ -2954,13 +2954,17 @@
     },
     "light": {
       "mark": "mark-light.svg",
-      "wordmark": "wordmark-light.svg"
+      "wordmark": "wordmark-light.svg",
+      "lockup": "lockup-light.svg"
     },
     "dark": {
       "mark": "mark-light.svg",
-      "wordmark": "wordmark-dark.svg"
+      "wordmark": "wordmark-dark.svg",
+      "lockup": "lockup-dark.svg"
     },
     "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
       "mark-black.svg",
       "mark-light.svg",
       "mark-white.svg",
@@ -4284,13 +4288,17 @@
     },
     "light": {
       "mark": "mark-light.svg",
-      "wordmark": "wordmark-light.svg"
+      "wordmark": "wordmark-light.svg",
+      "lockup": "lockup-light.svg"
     },
     "dark": {
       "mark": "mark-light.svg",
-      "wordmark": "wordmark-dark.svg"
+      "wordmark": "wordmark-dark.svg",
+      "lockup": "lockup-dark.svg"
     },
     "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
       "mark-black.svg",
       "mark-light.svg",
       "mark-white.svg",
@@ -4722,13 +4730,17 @@
     },
     "light": {
       "mark": "mark-light.svg",
-      "wordmark": "wordmark-light.svg"
+      "wordmark": "wordmark-light.svg",
+      "lockup": "lockup-light.svg"
     },
     "dark": {
       "mark": "mark-dark.svg",
-      "wordmark": "wordmark-dark.svg"
+      "wordmark": "wordmark-dark.svg",
+      "lockup": "lockup-dark.svg"
     },
     "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
       "mark-dark.svg",
       "mark-light.svg",
       "wordmark-dark.svg",
@@ -4807,13 +4819,16 @@
     },
     "light": {
       "mark": "mark-light.svg",
-      "wordmark": "wordmark-light.svg"
+      "wordmark": "wordmark-light.svg",
+      "lockup": "lockup-light.svg"
     },
     "dark": {
       "mark": "mark-dark.svg",
-      "wordmark": "wordmark-dark.svg"
+      "wordmark": "wordmark-dark.svg",
+      "lockup": "lockup-light.svg"
     },
     "files": [
+      "lockup-light.svg",
       "mark-dark.svg",
       "mark-light.svg",
       "wordmark-dark.svg",
@@ -7340,17 +7355,21 @@
     },
     "light": {
       "mark": "mark-light.svg",
+      "wordmark": "wordmark-light.svg",
       "lockup": "lockup-light.svg"
     },
     "dark": {
       "mark": "mark-dark.svg",
+      "wordmark": "wordmark-dark.svg",
       "lockup": "lockup-dark.svg"
     },
     "files": [
       "lockup-dark.svg",
       "lockup-light.svg",
       "mark-dark.svg",
-      "mark-light.svg"
+      "mark-light.svg",
+      "wordmark-dark.svg",
+      "wordmark-light.svg"
     ]
   },
   {
@@ -8886,13 +8905,17 @@
     },
     "light": {
       "mark": "mark-light.svg",
-      "wordmark": "wordmark-light.svg"
+      "wordmark": "wordmark-light.svg",
+      "lockup": "lockup-light.svg"
     },
     "dark": {
       "mark": "mark-light.svg",
-      "wordmark": "wordmark-dark.svg"
+      "wordmark": "wordmark-dark.svg",
+      "lockup": "lockup-dark.svg"
     },
     "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
       "mark-black.svg",
       "mark-light.svg",
       "mark-white.svg",
@@ -11217,13 +11240,17 @@
     },
     "light": {
       "mark": "mark-light.svg",
-      "wordmark": "wordmark-light.svg"
+      "wordmark": "wordmark-light.svg",
+      "lockup": "lockup-light.svg"
     },
     "dark": {
       "mark": "mark-dark.svg",
-      "wordmark": "wordmark-dark.svg"
+      "wordmark": "wordmark-dark.svg",
+      "lockup": "lockup-dark.svg"
     },
     "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
       "mark-dark.svg",
       "mark-light.svg",
       "wordmark-dark.svg",
