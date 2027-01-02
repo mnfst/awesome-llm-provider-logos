@@ -2,17 +2,17 @@
 
 Which brands have a logo in this repository and which still wait for one. This file is rebuilt after every merge.
 
-**442 brands are ready to use. 264 wait for a logo, 34 of them with an open issue.**
+**442 brands are ready to use. 264 wait for a logo, 35 of them with an open issue.**
 
 | Category | Ready | Waiting | With an issue |
 | --- | ---: | ---: | ---: |
 | [Labs](#labs) | 66 | 27 | 4 |
-| [Providers](#providers) | 161 | 145 | 14 |
+| [Providers](#providers) | 161 | 145 | 15 |
 | [Gateways](#gateways) | 35 | 44 | 5 |
 | [Models](#models) | 75 | 14 | 1 |
 | [Agents](#agents) | 27 | 10 | 3 |
 | [Apps and tools](#apps-and-tools) | 106 | 24 | 7 |
-| **All brands** | **442** | **264** | **34** |
+| **All brands** | **442** | **264** | **35** |
 
 A brand filed under two categories counts as ready in both, so the Ready column adds up to more than the total.
 
@@ -30,7 +30,7 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [Celeris](https://celeris.ai) | Not tried yet |  |
 | Cognition | Not tried yet |  |
 | [EleutherAI](https://www.eleuther.ai) | Not tried yet |  |
-| [Fudan MOSS](https://moss.fastnlp.top) | Not tried yet |  |
+| [Fudan MOSS](https://moss.fastnlp.top) | Logo wanted |  |
 | [G42](https://www.g42.ai) | Not tried yet |  |
 | Gradient AI | Not tried yet |  |
 | [Higgsfield](https://higgsfield.ai) | Not tried yet |  |
@@ -65,7 +65,7 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [above.dev](https://above.dev) | Not tried yet |  |
 | [Adaption](https://docs.adaptionlabs.ai) | Not tried yet |  |
 | [Adzuki AI](https://adzukiai.com) | Not tried yet |  |
-| [AI Power Grid](https://aipowergrid.io) | Not tried yet |  |
+| [AI Power Grid](https://aipowergrid.io) | Logo wanted | [#72](https://github.com/mnfst/awesome-ai-brand-logos/issues/72) |
 | [AIGROW](https://aigrow.gg) | Not tried yet |  |
 | [AiOnly](https://aionly.app) | Not tried yet |  |
 | [Ambient](https://ambient.xyz) | Not tried yet |  |
@@ -81,10 +81,10 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [CedarLLM](https://cedarllm.com) | Not tried yet |  |
 | [CheapestToken](https://cheapest-token.com) | Not tried yet |  |
 | [cheapllm.shop](https://cheapllm.shop) | Not tried yet |  |
-| [Cirrascale](https://www.cirrascale.com) | Not tried yet |  |
+| [Cirrascale](https://www.cirrascale.com) | Pull request open |  |
 | [Claudinio](https://claudin.io) | Not tried yet |  |
 | [CloudFerro Sherlock](https://docs.cloudferro.com) | Not tried yet |  |
-| [Confidential AI](https://confidential.ai) | Not tried yet |  |
+| [Confidential AI](https://confidential.ai) | Pull request open |  |
 | [CoreWeave](https://docs.coreweave.com) | Not tried yet |  |
 | [Cortecs](https://api.cortecs.ai) | Not tried yet |  |
 | Crucible | Not tried yet |  |
@@ -111,14 +111,14 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [Inference APIs](https://inferenceapis.com) | Logo wanted | [#41](https://github.com/mnfst/awesome-llm-provider-logos/issues/41) |
 | Inference.net | Not tried yet |  |
 | [Inferris](https://inferris.ai) | Not tried yet |  |
-| [Infomaniak](https://www.infomaniak.com) | Not tried yet |  |
+| [Infomaniak](https://www.infomaniak.com) | Pull request open |  |
 | [Inworld](https://inworld.ai) | Not tried yet |  |
 | [Isoquant](https://isoquant.ai) | Not tried yet |  |
 | [IteraCompute](https://iteracompute.com) | Not tried yet |  |
 | [Jalapeno Cloud](https://www.jalapeno-cloud.ai) | Not tried yet |  |
 | [JoinGonka](https://gate.joingonka.ai) | Not tried yet |  |
 | [JZSTOKEN](https://jzstoken.com) | Not tried yet |  |
-| [Keln](https://docs.keln.ai) | Not tried yet |  |
+| [Keln](https://docs.keln.ai) | Pull request open |  |
 | [Kenari](https://kenari.id) | Not tried yet |  |
 | [Kingsoft Cloud](https://www.ksyun.com) | Not tried yet |  |
 | [Kollab](https://www.kollab.com) | Not tried yet |  |
@@ -133,16 +133,16 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [Mallard AI](https://mallardai.co.uk) | Not tried yet |  |
 | [Mancer 2](https://mancer.tech) | Not tried yet |  |
 | [Meganova](https://docs.meganova.ai) | Not tried yet |  |
-| [Melious](https://melious.ai) | Not tried yet |  |
+| [Melious](https://melious.ai) | Pull request open |  |
 | [meraGPT](https://meragpt.com) | Not tried yet |  |
 | [Moark](https://moark.com) | Not tried yet |  |
 | [Modular](https://docs.modular.com) | Not tried yet |  |
 | [Moneo](https://moneo.one) | Not tried yet |  |
 | Motif Technologies | Not tried yet |  |
-| [Neon](https://neon.com) | Not tried yet |  |
+| [Neon](https://neon.com) | Logo wanted |  |
 | [Nex AGI](https://api.nex-agi.cn) | Logo wanted | [#24](https://github.com/mnfst/awesome-llm-provider-logos/issues/24) |
 | [Nscale](https://www.nscale.com) | Not tried yet |  |
-| [Oathbreaker AI](https://oathbreaker.ai) | Not tried yet |  |
+| [Oathbreaker AI](https://oathbreaker.ai) | Pull request open |  |
 | [Ofox](https://ofox.ai) | Not tried yet |  |
 | openinfer | Not tried yet |  |
 | [OpenInference](https://www.openinference.ai) | Not tried yet |  |
@@ -196,7 +196,7 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [Vancine](https://vancine.com) | Not tried yet |  |
 | [Verda](https://docs.verda.com) | Logo wanted |  |
 | [Vispark](https://lab.vispark.in) | Not tried yet |  |
-| [Vivgrid](https://docs.vivgrid.com) | Not tried yet |  |
+| [Vivgrid](https://docs.vivgrid.com) | Pull request open |  |
 | [Vultr](https://api.vultrinference.com) | Not tried yet |  |
 | [Wallaby](https://wallabytoken.com) | Logo wanted | [#29](https://github.com/mnfst/awesome-llm-provider-logos/issues/29) |
 | [Watt Cloud](https://www.watt-cloud.com) | Not tried yet |  |
@@ -212,18 +212,18 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | --- | --- | --- |
 | [AgentRouter](https://agentrouter.org) | Logo wanted | [#65](https://github.com/mnfst/awesome-ai-brand-logos/issues/65) |
 | [AI-ROUTER](https://ai-router.dev) | Not tried yet |  |
-| [Aixy](https://docs.aixy-gateway.com) | Not tried yet |  |
+| [Aixy](https://docs.aixy-gateway.com) | Pull request open |  |
 | [AKI.IO](https://aki.io) | Not tried yet |  |
 | [AnyAPI](https://docs.anyapi.ai) | Not tried yet |  |
 | [APIKO](https://apiko.app) | Not tried yet |  |
 | [Bumo Router](https://bumo.ai) | Logo wanted | [#36](https://github.com/mnfst/awesome-llm-provider-logos/issues/36) |
 | [Concentrate](https://concentrate.ai) | Not tried yet |  |
-| [Hostinger Router](https://www.hostinger.com) | Not tried yet |  |
+| [Hostinger Router](https://www.hostinger.com) | Pull request open |  |
 | [Infer by Flow7](https://infer.flow7.org) | Not tried yet |  |
 | [InferAll](https://inferall.ai) | Not tried yet |  |
 | [Infersia](https://infersia.com) | Not tried yet |  |
 | [Klavo AI](https://ai.klavo.ru) | Not tried yet |  |
-| [KoRouter](https://korouter.ai) | Not tried yet |  |
+| [KoRouter](https://korouter.ai) | Pull request open |  |
 | [Kunavo](https://kunavo.com) | Not tried yet |  |
 | llamagate | Not tried yet |  |
 | [LLMTR](https://llmtr.com) | Not tried yet |  |
@@ -234,7 +234,7 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [OrcaRouter](https://docs.orcarouter.ai) | Not tried yet |  |
 | [Phase Router](https://router.phase.xyz) | Not tried yet |  |
 | [Portkey](https://portkey.ai) | Logo wanted | [#14](https://github.com/mnfst/awesome-llm-provider-logos/issues/14) |
-| [Respan](https://respan.ai) | Not tried yet |  |
+| [Respan](https://respan.ai) | Pull request open |  |
 | [routing.run](https://app.routing.run) | Not tried yet |  |
 | [RuAPI](https://www.ruapi.ai) | Logo wanted | [#20](https://github.com/mnfst/awesome-llm-provider-logos/issues/20) |
 | [SAGG](https://api.privatedeskai.com) | Not tried yet |  |
@@ -252,7 +252,7 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [TokenLab](https://tokenlab.sh) | Not tried yet |  |
 | [TokenRouter](https://www.tokenrouter.com) | Not tried yet |  |
 | [UnoRouter](https://unorouter.com) | Not tried yet |  |
-| [UplinkSwitch](https://uplinkswitch.ai) | Not tried yet |  |
+| [UplinkSwitch](https://uplinkswitch.ai) | Pull request open |  |
 | [xxapi](https://docs.xxapi.ai) | Not tried yet |  |
 
 ## Models

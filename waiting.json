@@ -84,8 +84,8 @@
     "name": "AI Power Grid",
     "category": "provider",
     "website": "https://aipowergrid.io",
-    "state": "Not tried yet",
-    "issue": null
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-ai-brand-logos/issues/72"
   },
   {
     "slug": "aistupidlevel",
@@ -140,7 +140,7 @@
     "name": "Aixy",
     "category": "gateway",
     "website": "https://docs.aixy-gateway.com",
-    "state": "Not tried yet",
+    "state": "Pull request open",
     "issue": null
   },
   {
@@ -356,7 +356,7 @@
     "name": "Cirrascale",
     "category": "provider",
     "website": "https://www.cirrascale.com",
-    "state": "Not tried yet",
+    "state": "Pull request open",
     "issue": null
   },
   {
@@ -420,7 +420,7 @@
     "name": "Confidential AI",
     "category": "provider",
     "website": "https://confidential.ai",
-    "state": "Not tried yet",
+    "state": "Pull request open",
     "issue": null
   },
   {
@@ -580,7 +580,7 @@
     "name": "Fudan MOSS",
     "category": "lab",
     "website": "https://moss.fastnlp.top",
-    "state": "Not tried yet",
+    "state": "Logo wanted",
     "issue": null
   },
   {
@@ -684,7 +684,7 @@
     "name": "Hostinger Router",
     "category": "gateway",
     "website": "https://www.hostinger.com",
-    "state": "Not tried yet",
+    "state": "Pull request open",
     "issue": null
   },
   {
@@ -780,7 +780,7 @@
     "name": "Infomaniak",
     "category": "provider",
     "website": "https://www.infomaniak.com",
-    "state": "Not tried yet",
+    "state": "Pull request open",
     "issue": null
   },
   {
@@ -860,7 +860,7 @@
     "name": "Keln",
     "category": "provider",
     "website": "https://docs.keln.ai",
-    "state": "Not tried yet",
+    "state": "Pull request open",
     "issue": null
   },
   {
@@ -908,7 +908,7 @@
     "name": "KoRouter",
     "category": "gateway",
     "website": "https://korouter.ai",
-    "state": "Not tried yet",
+    "state": "Pull request open",
     "issue": null
   },
   {
@@ -1068,7 +1068,7 @@
     "name": "Melious",
     "category": "provider",
     "website": "https://melious.ai",
-    "state": "Not tried yet",
+    "state": "Pull request open",
     "issue": null
   },
   {
@@ -1172,7 +1172,7 @@
     "name": "Neon",
     "category": "provider",
     "website": "https://neon.com",
-    "state": "Not tried yet",
+    "state": "Logo wanted",
     "issue": null
   },
   {
@@ -1204,7 +1204,7 @@
     "name": "Oathbreaker AI",
     "category": "provider",
     "website": "https://oathbreaker.ai",
-    "state": "Not tried yet",
+    "state": "Pull request open",
     "issue": null
   },
   {
@@ -1508,7 +1508,7 @@
     "name": "Respan",
     "category": "gateway",
     "website": "https://respan.ai",
-    "state": "Not tried yet",
+    "state": "Pull request open",
     "issue": null
   },
   {
@@ -1988,7 +1988,7 @@
     "name": "UplinkSwitch",
     "category": "gateway",
     "website": "https://uplinkswitch.ai",
-    "state": "Not tried yet",
+    "state": "Pull request open",
     "issue": null
   },
   {
@@ -2020,7 +2020,7 @@
     "name": "Vivgrid",
     "category": "provider",
     "website": "https://docs.vivgrid.com",
-    "state": "Not tried yet",
+    "state": "Pull request open",
     "issue": null
   },
   {
