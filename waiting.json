@@ -1720,14 +1720,6 @@
     "issue": null
   },
   {
-    "slug": "sokkan",
-    "name": "SOKKAN Router",
-    "category": "gateway",
-    "website": "https://router.sokkan.ch",
-    "state": "Not tried yet",
-    "issue": null
-  },
-  {
     "slug": "sparrowcodes",
     "name": "SparrowCodes",
     "category": "gateway",
