@@ -136,14 +136,6 @@
     "issue": null
   },
   {
-    "slug": "aixy",
-    "name": "Aixy",
-    "category": "gateway",
-    "website": "https://docs.aixy-gateway.com",
-    "state": "Pull request open",
-    "issue": null
-  },
-  {
     "slug": "aki-io",
     "name": "AKI.IO",
     "category": "gateway",
@@ -352,14 +344,6 @@
     "issue": null
   },
   {
-    "slug": "cirrascale",
-    "name": "Cirrascale",
-    "category": "provider",
-    "website": "https://www.cirrascale.com",
-    "state": "Pull request open",
-    "issue": null
-  },
-  {
     "slug": "clackyai",
     "name": "ClackyAI",
     "category": "app",
@@ -413,14 +397,6 @@
     "category": "gateway",
     "website": "https://concentrate.ai",
     "state": "Not tried yet",
-    "issue": null
-  },
-  {
-    "slug": "confidential-ai",
-    "name": "Confidential AI",
-    "category": "provider",
-    "website": "https://confidential.ai",
-    "state": "Pull request open",
     "issue": null
   },
   {
@@ -680,14 +656,6 @@
     "issue": null
   },
   {
-    "slug": "hostinger-router",
-    "name": "Hostinger Router",
-    "category": "gateway",
-    "website": "https://www.hostinger.com",
-    "state": "Pull request open",
-    "issue": null
-  },
-  {
     "slug": "hpc-ai",
     "name": "HPC-AI",
     "category": "provider",
@@ -776,14 +744,6 @@
     "issue": null
   },
   {
-    "slug": "infomaniak",
-    "name": "Infomaniak",
-    "category": "provider",
-    "website": "https://www.infomaniak.com",
-    "state": "Pull request open",
-    "issue": null
-  },
-  {
     "slug": "inworld",
     "name": "Inworld",
     "category": "provider",
@@ -856,14 +816,6 @@
     "issue": null
   },
   {
-    "slug": "keln",
-    "name": "Keln",
-    "category": "provider",
-    "website": "https://docs.keln.ai",
-    "state": "Pull request open",
-    "issue": null
-  },
-  {
     "slug": "kenari",
     "name": "Kenari",
     "category": "provider",
@@ -901,14 +853,6 @@
     "category": "provider",
     "website": "https://www.kollab.com",
     "state": "Not tried yet",
-    "issue": null
-  },
-  {
-    "slug": "korouter",
-    "name": "KoRouter",
-    "category": "gateway",
-    "website": "https://korouter.ai",
-    "state": "Pull request open",
     "issue": null
   },
   {
@@ -1064,14 +1008,6 @@
     "issue": null
   },
   {
-    "slug": "melious",
-    "name": "Melious",
-    "category": "provider",
-    "website": "https://melious.ai",
-    "state": "Pull request open",
-    "issue": null
-  },
-  {
     "slug": "meragpt",
     "name": "meraGPT",
     "category": "provider",
@@ -1197,14 +1133,6 @@
     "category": "provider",
     "website": "https://www.nscale.com",
     "state": "Not tried yet",
-    "issue": null
-  },
-  {
-    "slug": "oathbreaker",
-    "name": "Oathbreaker AI",
-    "category": "provider",
-    "website": "https://oathbreaker.ai",
-    "state": "Pull request open",
     "issue": null
   },
   {
@@ -1501,14 +1429,6 @@
     "category": "provider",
     "website": null,
     "state": "Not tried yet",
-    "issue": null
-  },
-  {
-    "slug": "respan",
-    "name": "Respan",
-    "category": "gateway",
-    "website": "https://respan.ai",
-    "state": "Pull request open",
     "issue": null
   },
   {
@@ -1984,14 +1904,6 @@
     "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/26"
   },
   {
-    "slug": "uplinkswitch",
-    "name": "UplinkSwitch",
-    "category": "gateway",
-    "website": "https://uplinkswitch.ai",
-    "state": "Pull request open",
-    "issue": null
-  },
-  {
     "slug": "vancine",
     "name": "Vancine",
     "category": "provider",
@@ -2013,14 +1925,6 @@
     "category": "provider",
     "website": "https://lab.vispark.in",
     "state": "Not tried yet",
-    "issue": null
-  },
-  {
-    "slug": "vivgrid",
-    "name": "Vivgrid",
-    "category": "provider",
-    "website": "https://docs.vivgrid.com",
-    "state": "Pull request open",
     "issue": null
   },
   {
