@@ -1,0 +1,17 @@
+{
+  "slug": "oathbreaker",
+  "name": "Oathbreaker AI",
+  "category": "provider",
+  "website": "https://oathbreaker.ai",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2027-01-02"
+    }
+  ],
+  "files": {
+    "mark-light.svg": {}
+  }
+}

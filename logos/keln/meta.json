@@ -1,0 +1,18 @@
+{
+  "slug": "keln",
+  "name": "Keln",
+  "category": "provider",
+  "website": "https://docs.keln.ai",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2027-01-02"
+    }
+  ],
+  "files": {
+    "mark-dark.svg": {},
+    "mark-light.svg": {}
+  }
+}
