@@ -1,5 +1,32 @@
 [
   {
+    "slug": "abliteration-ai",
+    "name": "abliteration.ai",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "maker": null,
+    "website": "https://docs.abliteration.ai",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-dark.svg"
+    },
+    "light": {
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg"
+    ]
+  },
+  {
     "slug": "ace",
     "name": "ACE",
     "category": "model",
@@ -4270,6 +4297,37 @@
     ]
   },
   {
+    "slug": "entrim",
+    "name": "Entrim",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "maker": null,
+    "website": "https://docs.entrim.ai",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg",
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg",
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
+      "mark-dark.svg",
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "essentialai",
     "name": "Essential AI",
     "category": "lab",
@@ -8138,6 +8196,33 @@
     ]
   },
   {
+    "slug": "lyceum",
+    "name": "Lyceum",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "maker": null,
+    "website": "https://docs.lyceum.technology",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-dark.svg"
+    },
+    "light": {
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg"
+    ]
+  },
+  {
     "slug": "magic",
     "name": "Magic",
     "category": "model",
@@ -11005,6 +11090,35 @@
     ]
   },
   {
+    "slug": "qvac",
+    "name": "QVAC",
+    "category": "app",
+    "categories": [
+      "app"
+    ],
+    "maker": null,
+    "website": "https://docs.qvac.tether.io",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg",
+      "wordmark": "wordmark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg",
+      "wordmark": "wordmark-light.svg"
+    },
+    "files": [
+      "mark-light.svg",
+      "wordmark-light.svg"
+    ]
+  },
+  {
     "slug": "qwen",
     "name": "Qwen (千问)",
     "category": "model",
@@ -12465,6 +12579,33 @@
     ]
   },
   {
+    "slug": "superbot-gg",
+    "name": "superbot",
+    "category": "agent",
+    "categories": [
+      "agent"
+    ],
+    "maker": null,
+    "website": "https://superbot.gg",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg"
+    },
+    "files": [
+      "mark-dark.svg",
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "sync",
     "name": "Sync",
     "category": "app",
@@ -12493,6 +12634,33 @@
       "mark-light.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "synthorai",
+    "name": "Synthorai",
+    "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
+    "maker": null,
+    "website": "https://synthorai.io",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg"
+    },
+    "files": [
+      "mark-dark.svg",
+      "mark-light.svg"
     ]
   },
   {
@@ -13157,6 +13325,32 @@
       "mark-white.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "uncensuredai",
+    "name": "UncensuredAI",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "maker": null,
+    "website": "https://uncensuredai.com",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg"
+    },
+    "files": [
+      "mark-light.svg"
     ]
   },
   {

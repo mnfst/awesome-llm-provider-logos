@@ -32,14 +32,6 @@
     "issue": null
   },
   {
-    "slug": "abliteration-ai",
-    "name": "abliteration.ai",
-    "category": "provider",
-    "website": "https://docs.abliteration.ai",
-    "state": "Pull request open",
-    "issue": null
-  },
-  {
     "slug": "above",
     "name": "above.dev",
     "category": "provider",
@@ -512,14 +504,6 @@
     "issue": null
   },
   {
-    "slug": "entrim",
-    "name": "Entrim",
-    "category": "provider",
-    "website": "https://docs.entrim.ai",
-    "state": "Pull request open",
-    "issue": null
-  },
-  {
     "slug": "ezkielyna",
     "name": "Ezkielyna",
     "category": "provider",
@@ -949,14 +933,6 @@
     "category": "lab",
     "website": "https://lucidquery.com",
     "state": "Not tried yet",
-    "issue": null
-  },
-  {
-    "slug": "lyceum",
-    "name": "Lyceum",
-    "category": "provider",
-    "website": "https://docs.lyceum.technology",
-    "state": "Pull request open",
     "issue": null
   },
   {
@@ -1400,14 +1376,6 @@
     "issue": null
   },
   {
-    "slug": "qvac",
-    "name": "QVAC",
-    "category": "app",
-    "website": "https://docs.qvac.tether.io",
-    "state": "Pull request open",
-    "issue": null
-  },
-  {
     "slug": "radixark",
     "name": "RadixArk",
     "category": "provider",
@@ -1640,6 +1608,14 @@
     "issue": null
   },
   {
+    "slug": "sokkan",
+    "name": "SOKKAN Router",
+    "category": "gateway",
+    "website": "https://router.sokkan.ch",
+    "state": "Pull request open",
+    "issue": null
+  },
+  {
     "slug": "sparrowcodes",
     "name": "SparrowCodes",
     "category": "gateway",
@@ -1696,14 +1672,6 @@
     "issue": null
   },
   {
-    "slug": "superbot-gg",
-    "name": "superbot",
-    "category": "agent",
-    "website": "https://superbot.gg",
-    "state": "Pull request open",
-    "issue": null
-  },
-  {
     "slug": "switchpoint",
     "name": "Switchpoint",
     "category": "provider",
@@ -1717,14 +1685,6 @@
     "category": "provider",
     "website": "https://synthetic.new",
     "state": "Not tried yet",
-    "issue": null
-  },
-  {
-    "slug": "synthorai",
-    "name": "Synthorai",
-    "category": "gateway",
-    "website": "https://synthorai.io",
-    "state": "Pull request open",
     "issue": null
   },
   {
@@ -1869,14 +1829,6 @@
     "category": "agent",
     "website": "https://app.umans.ai",
     "state": "Not tried yet",
-    "issue": null
-  },
-  {
-    "slug": "uncensuredai",
-    "name": "UncensuredAI",
-    "category": "provider",
-    "website": "https://uncensuredai.com",
-    "state": "Pull request open",
     "issue": null
   },
   {

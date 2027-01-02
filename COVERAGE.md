@@ -2,17 +2,17 @@
 
 Which brands have a logo in this repository and which still wait for one. This file is rebuilt after every merge.
 
-**454 brands are ready to use. 252 wait for a logo, 35 of them with an open issue.**
+**461 brands are ready to use. 245 wait for a logo, 35 of them with an open issue.**
 
 | Category | Ready | Waiting | With an issue |
 | --- | ---: | ---: | ---: |
 | [Labs](#labs) | 66 | 27 | 4 |
-| [Providers](#providers) | 168 | 138 | 15 |
-| [Gateways](#gateways) | 40 | 39 | 5 |
+| [Providers](#providers) | 172 | 134 | 15 |
+| [Gateways](#gateways) | 41 | 38 | 5 |
 | [Models](#models) | 75 | 14 | 1 |
-| [Agents](#agents) | 27 | 10 | 3 |
-| [Apps and tools](#apps-and-tools) | 106 | 24 | 7 |
-| **All brands** | **454** | **252** | **35** |
+| [Agents](#agents) | 28 | 9 | 3 |
+| [Apps and tools](#apps-and-tools) | 107 | 23 | 7 |
+| **All brands** | **461** | **245** | **35** |
 
 A brand filed under two categories counts as ready in both, so the Ready column adds up to more than the total.
 
@@ -54,14 +54,13 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 
 ## Providers
 
-168 ready, 138 waiting.
+172 ready, 134 waiting.
 
 | Brand | State | Issue |
 | --- | --- | --- |
 | [50X](https://ai.50x.energy) | Logo wanted | [#22](https://github.com/mnfst/awesome-llm-provider-logos/issues/22) |
 | [5dive](https://5dive.ai) | Not tried yet |  |
 | [AbliteratedLLM](https://abliteratedllm.dev) | Not tried yet |  |
-| [abliteration.ai](https://docs.abliteration.ai) | Pull request open |  |
 | [above.dev](https://above.dev) | Not tried yet |  |
 | [Adaption](https://docs.adaptionlabs.ai) | Not tried yet |  |
 | [Adzuki AI](https://adzukiai.com) | Not tried yet |  |
@@ -94,7 +93,6 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [Doubleword](https://docs.doubleword.ai) | Not tried yet |  |
 | [EBCloud](https://docs.ebtech.com) | Not tried yet |  |
 | [engy](https://engy.ai) | Not tried yet |  |
-| [Entrim](https://docs.entrim.ai) | Pull request open |  |
 | [Ezkielyna](https://ezkielyna.store) | Not tried yet |  |
 | [Frequency](https://docs.miraiminds.co) | Logo wanted | [#66](https://github.com/mnfst/awesome-ai-brand-logos/issues/66) |
 | gmi | Not tried yet |  |
@@ -124,7 +122,6 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | kyma | Not tried yet |  |
 | lemonade | Not tried yet |  |
 | libertai | Not tried yet |  |
-| [Lyceum](https://docs.lyceum.technology) | Pull request open |  |
 | [Lynkr](https://github.com) | Logo wanted |  |
 | [Mallard AI](https://mallardai.co.uk) | Not tried yet |  |
 | [Mancer 2](https://mancer.tech) | Not tried yet |  |
@@ -185,7 +182,6 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | TNG | Not tried yet |  |
 | [TokenGo](https://www.tokengo.com) | Logo wanted | [#42](https://github.com/mnfst/awesome-llm-provider-logos/issues/42) |
 | [TrustedTokens](https://trustedtokens.eu) | Not tried yet |  |
-| [UncensuredAI](https://uncensuredai.com) | Pull request open |  |
 | [Unrestricted](https://unrestricted.sh) | Logo wanted | [#26](https://github.com/mnfst/awesome-llm-provider-logos/issues/26) |
 | [Vancine](https://vancine.com) | Not tried yet |  |
 | [Verda](https://docs.verda.com) | Logo wanted |  |
@@ -199,7 +195,7 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 
 ## Gateways
 
-40 ready, 39 waiting.
+41 ready, 38 waiting.
 
 | Brand | State | Issue |
 | --- | --- | --- |
@@ -230,8 +226,8 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [SaladCloud AI Gateway](https://docs.salad.com) | Not tried yet |  |
 | [SandBase](https://www.sandbase.ai) | Not tried yet |  |
 | [SayGM](https://saygm.com) | Not tried yet |  |
+| [SOKKAN Router](https://router.sokkan.ch) | Pull request open |  |
 | [SparrowCodes](https://sparrowcodes.com) | Not tried yet |  |
-| [Synthorai](https://synthorai.io) | Pull request open |  |
 | [TeamoRouter](https://teamorouter.com) | Not tried yet |  |
 | [The Grid AI](https://thegrid.ai) | Not tried yet |  |
 | [TheRouter](https://therouter.ai) | Not tried yet |  |
@@ -265,7 +261,7 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 
 ## Agents
 
-27 ready, 10 waiting.
+28 ready, 9 waiting.
 
 | Brand | State | Issue |
 | --- | --- | --- |
@@ -276,13 +272,12 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [Kimchi Inference](https://docs.kimchi.dev) | Not tried yet |  |
 | [Oh My Pi](https://omp.sh) | Logo wanted | [#16](https://github.com/mnfst/awesome-llm-provider-logos/issues/16) |
 | [Perplexity Agent](https://docs.perplexity.ai) | Not tried yet |  |
-| [superbot](https://superbot.gg) | Pull request open |  |
 | [Tabnine](https://www.tabnine.com) | Logo wanted | [#33](https://github.com/mnfst/awesome-llm-provider-logos/issues/33) |
 | [Umans AI](https://app.umans.ai) | Not tried yet |  |
 
 ## Apps and tools
 
-106 ready, 24 waiting.
+107 ready, 23 waiting.
 
 | Brand | State | Issue |
 | --- | --- | --- |
@@ -304,7 +299,6 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [Obscurify.ai](https://obscurify.ai) | Logo wanted | [#8](https://github.com/mnfst/awesome-llm-provider-logos/issues/8) |
 | [OpenReason](https://openreason.app) | Not tried yet |  |
 | [Parallel](https://parallel.ai) | Not tried yet |  |
-| [QVAC](https://docs.qvac.tether.io) | Pull request open |  |
 | [RikkaHub](https://rikka-ai.com) | Logo wanted | [#56](https://github.com/mnfst/awesome-ai-brand-logos/issues/56) |
 | [Sider](https://sider.ai) | Logo wanted | [#18](https://github.com/mnfst/awesome-llm-provider-logos/issues/18) |
 | [Speechify](https://speechify.com) | Not tried yet |  |
