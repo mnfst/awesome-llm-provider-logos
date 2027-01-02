@@ -1,0 +1,18 @@
+{
+  "slug": "cirrascale",
+  "name": "Cirrascale",
+  "category": "provider",
+  "website": "https://www.cirrascale.com",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2027-01-02"
+    }
+  ],
+  "files": {
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {}
+  }
+}

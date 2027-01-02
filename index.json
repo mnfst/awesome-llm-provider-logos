@@ -523,6 +523,33 @@
     ]
   },
   {
+    "slug": "aixy",
+    "name": "Aixy",
+    "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
+    "maker": null,
+    "website": "https://docs.aixy-gateway.com",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg"
+    },
+    "files": [
+      "mark-dark.svg",
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "akashchat",
     "name": "AkashChat",
     "category": "provider",
@@ -2392,6 +2419,33 @@
     ]
   },
   {
+    "slug": "cirrascale",
+    "name": "Cirrascale",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "maker": null,
+    "website": "https://www.cirrascale.com",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-dark.svg"
+    },
+    "light": {
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg"
+    ]
+  },
+  {
     "slug": "civitai",
     "name": "Civitai",
     "category": "provider",
@@ -3040,6 +3094,37 @@
       "mark-light.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "confidential-ai",
+    "name": "Confidential AI",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "maker": null,
+    "website": "https://confidential.ai",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg",
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg",
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
+      "mark-dark.svg",
+      "mark-light.svg"
     ]
   },
   {
@@ -5680,6 +5765,36 @@
     ]
   },
   {
+    "slug": "hostinger-router",
+    "name": "Hostinger Router",
+    "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
+    "maker": null,
+    "website": "https://www.hostinger.com",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg",
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg",
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "huawei",
     "name": "Huawei",
     "category": "lab",
@@ -6339,6 +6454,36 @@
     ]
   },
   {
+    "slug": "infomaniak",
+    "name": "Infomaniak",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "maker": null,
+    "website": "https://www.infomaniak.com",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg",
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg",
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "internlm",
     "name": "InternLM",
     "category": "lab",
@@ -6581,6 +6726,33 @@
       "mark-light.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "keln",
+    "name": "Keln",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "maker": null,
+    "website": "https://docs.keln.ai",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg"
+    },
+    "files": [
+      "mark-dark.svg",
+      "mark-light.svg"
     ]
   },
   {
@@ -6866,6 +7038,37 @@
       "mark-dark.svg",
       "mark-light.svg",
       "mark-white.svg"
+    ]
+  },
+  {
+    "slug": "korouter",
+    "name": "KoRouter",
+    "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
+    "maker": null,
+    "website": "https://korouter.ai",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg",
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg",
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
+      "mark-dark.svg",
+      "mark-light.svg"
     ]
   },
   {
@@ -8223,6 +8426,33 @@
     ]
   },
   {
+    "slug": "melious",
+    "name": "Melious",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "maker": null,
+    "website": "https://melious.ai",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-dark.svg"
+    },
+    "light": {
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg"
+    ]
+  },
+  {
     "slug": "menlo",
     "name": "MENLO (Lucy/Jan-nano)",
     "category": "provider",
@@ -9442,6 +9672,32 @@
       "mark-white.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "oathbreaker",
+    "name": "Oathbreaker AI",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "maker": null,
+    "website": "https://oathbreaker.ai",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg"
+    },
+    "files": [
+      "mark-light.svg"
     ]
   },
   {
@@ -11047,6 +11303,33 @@
     "files": [
       "mark-dark.svg",
       "mark-light.svg"
+    ]
+  },
+  {
+    "slug": "respan",
+    "name": "Respan",
+    "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
+    "maker": null,
+    "website": "https://respan.ai",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-dark.svg"
+    },
+    "light": {
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg"
     ]
   },
   {
@@ -12924,6 +13207,37 @@
     ]
   },
   {
+    "slug": "uplinkswitch",
+    "name": "UplinkSwitch",
+    "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
+    "maker": null,
+    "website": "https://uplinkswitch.ai",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg",
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg",
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
+      "mark-dark.svg",
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "upstage",
     "name": "Upstage",
     "category": "lab",
@@ -13172,6 +13486,33 @@
       "mark-light.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "vivgrid",
+    "name": "Vivgrid",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "maker": null,
+    "website": "https://docs.vivgrid.com",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-dark.svg"
+    },
+    "light": {
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg"
     ]
   },
   {

@@ -1,0 +1,18 @@
+{
+  "slug": "respan",
+  "name": "Respan",
+  "category": "gateway",
+  "website": "https://respan.ai",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2027-01-02"
+    }
+  ],
+  "files": {
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {}
+  }
+}

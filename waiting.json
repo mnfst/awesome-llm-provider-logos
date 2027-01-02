@@ -36,7 +36,7 @@
     "name": "abliteration.ai",
     "category": "provider",
     "website": "https://docs.abliteration.ai",
-    "state": "Not tried yet",
+    "state": "Pull request open",
     "issue": null
   },
   {
@@ -76,16 +76,16 @@
     "name": "AgentRouter",
     "category": "gateway",
     "website": "https://agentrouter.org",
-    "state": "Not tried yet",
-    "issue": null
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-ai-brand-logos/issues/65"
   },
   {
     "slug": "aipg",
     "name": "AI Power Grid",
     "category": "provider",
     "website": "https://aipowergrid.io",
-    "state": "Not tried yet",
-    "issue": null
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-ai-brand-logos/issues/72"
   },
   {
     "slug": "aistupidlevel",
@@ -132,14 +132,6 @@
     "name": "AiOnly",
     "category": "provider",
     "website": "https://aionly.app",
-    "state": "Not tried yet",
-    "issue": null
-  },
-  {
-    "slug": "aixy",
-    "name": "Aixy",
-    "category": "gateway",
-    "website": "https://docs.aixy-gateway.com",
     "state": "Not tried yet",
     "issue": null
   },
@@ -236,8 +228,8 @@
     "name": "Bailing",
     "category": "provider",
     "website": "https://developer.ant-ling.com",
-    "state": "Not tried yet",
-    "issue": null
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-ai-brand-logos/issues/68"
   },
   {
     "slug": "bee",
@@ -352,14 +344,6 @@
     "issue": null
   },
   {
-    "slug": "cirrascale",
-    "name": "Cirrascale",
-    "category": "provider",
-    "website": "https://www.cirrascale.com",
-    "state": "Not tried yet",
-    "issue": null
-  },
-  {
     "slug": "clackyai",
     "name": "ClackyAI",
     "category": "app",
@@ -412,14 +396,6 @@
     "name": "Concentrate",
     "category": "gateway",
     "website": "https://concentrate.ai",
-    "state": "Not tried yet",
-    "issue": null
-  },
-  {
-    "slug": "confidential-ai",
-    "name": "Confidential AI",
-    "category": "provider",
-    "website": "https://confidential.ai",
     "state": "Not tried yet",
     "issue": null
   },
@@ -540,7 +516,7 @@
     "name": "Entrim",
     "category": "provider",
     "website": "https://docs.entrim.ai",
-    "state": "Not tried yet",
+    "state": "Pull request open",
     "issue": null
   },
   {
@@ -564,8 +540,8 @@
     "name": "Frequency",
     "category": "provider",
     "website": "https://docs.miraiminds.co",
-    "state": "Not tried yet",
-    "issue": null
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-ai-brand-logos/issues/66"
   },
   {
     "slug": "frogbot",
@@ -580,7 +556,7 @@
     "name": "Fudan MOSS",
     "category": "lab",
     "website": "https://moss.fastnlp.top",
-    "state": "Not tried yet",
+    "state": "Logo wanted",
     "issue": null
   },
   {
@@ -680,14 +656,6 @@
     "issue": null
   },
   {
-    "slug": "hostinger-router",
-    "name": "Hostinger Router",
-    "category": "gateway",
-    "website": "https://www.hostinger.com",
-    "state": "Not tried yet",
-    "issue": null
-  },
-  {
     "slug": "hpc-ai",
     "name": "HPC-AI",
     "category": "provider",
@@ -776,14 +744,6 @@
     "issue": null
   },
   {
-    "slug": "infomaniak",
-    "name": "Infomaniak",
-    "category": "provider",
-    "website": "https://www.infomaniak.com",
-    "state": "Not tried yet",
-    "issue": null
-  },
-  {
     "slug": "inworld",
     "name": "Inworld",
     "category": "provider",
@@ -856,14 +816,6 @@
     "issue": null
   },
   {
-    "slug": "keln",
-    "name": "Keln",
-    "category": "provider",
-    "website": "https://docs.keln.ai",
-    "state": "Not tried yet",
-    "issue": null
-  },
-  {
     "slug": "kenari",
     "name": "Kenari",
     "category": "provider",
@@ -904,14 +856,6 @@
     "issue": null
   },
   {
-    "slug": "korouter",
-    "name": "KoRouter",
-    "category": "gateway",
-    "website": "https://korouter.ai",
-    "state": "Not tried yet",
-    "issue": null
-  },
-  {
     "slug": "kosmik",
     "name": "Kosmik Compute",
     "category": "provider",
@@ -940,8 +884,8 @@
     "name": "KUAE Cloud Coding Plan",
     "category": "provider",
     "website": "https://docs.mthreads.com",
-    "state": "Not tried yet",
-    "issue": null
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-ai-brand-logos/issues/69"
   },
   {
     "slug": "kunavo",
@@ -1012,7 +956,7 @@
     "name": "Lyceum",
     "category": "provider",
     "website": "https://docs.lyceum.technology",
-    "state": "Not tried yet",
+    "state": "Pull request open",
     "issue": null
   },
   {
@@ -1064,14 +1008,6 @@
     "issue": null
   },
   {
-    "slug": "melious",
-    "name": "Melious",
-    "category": "provider",
-    "website": "https://melious.ai",
-    "state": "Not tried yet",
-    "issue": null
-  },
-  {
     "slug": "meragpt",
     "name": "meraGPT",
     "category": "provider",
@@ -1116,8 +1052,8 @@
     "name": "Model Oracle AI",
     "category": "gateway",
     "website": "https://modeloracle.com",
-    "state": "Not tried yet",
-    "issue": null
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-ai-brand-logos/issues/64"
   },
   {
     "slug": "modelis",
@@ -1172,7 +1108,7 @@
     "name": "Neon",
     "category": "provider",
     "website": "https://neon.com",
-    "state": "Not tried yet",
+    "state": "Logo wanted",
     "issue": null
   },
   {
@@ -1196,14 +1132,6 @@
     "name": "Nscale",
     "category": "provider",
     "website": "https://www.nscale.com",
-    "state": "Not tried yet",
-    "issue": null
-  },
-  {
-    "slug": "oathbreaker",
-    "name": "Oathbreaker AI",
-    "category": "provider",
-    "website": "https://oathbreaker.ai",
     "state": "Not tried yet",
     "issue": null
   },
@@ -1284,8 +1212,8 @@
     "name": "ParalonCloud",
     "category": "provider",
     "website": "https://paraloncloud.com",
-    "state": "Not tried yet",
-    "issue": null
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-ai-brand-logos/issues/63"
   },
   {
     "slug": "unbiased",
@@ -1476,7 +1404,7 @@
     "name": "QVAC",
     "category": "app",
     "website": "https://docs.qvac.tether.io",
-    "state": "Not tried yet",
+    "state": "Pull request open",
     "issue": null
   },
   {
@@ -1500,14 +1428,6 @@
     "name": "resetdata",
     "category": "provider",
     "website": null,
-    "state": "Not tried yet",
-    "issue": null
-  },
-  {
-    "slug": "respan",
-    "name": "Respan",
-    "category": "gateway",
-    "website": "https://respan.ai",
     "state": "Not tried yet",
     "issue": null
   },
@@ -1668,8 +1588,8 @@
     "name": "SCNet Token Plan",
     "category": "provider",
     "website": "https://www.scnet.cn",
-    "state": "Not tried yet",
-    "issue": null
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-ai-brand-logos/issues/67"
   },
   {
     "slug": "scx",
@@ -1780,7 +1700,7 @@
     "name": "superbot",
     "category": "agent",
     "website": "https://superbot.gg",
-    "state": "Not tried yet",
+    "state": "Pull request open",
     "issue": null
   },
   {
@@ -1804,7 +1724,7 @@
     "name": "Synthorai",
     "category": "gateway",
     "website": "https://synthorai.io",
-    "state": "Not tried yet",
+    "state": "Pull request open",
     "issue": null
   },
   {
@@ -1956,7 +1876,7 @@
     "name": "UncensuredAI",
     "category": "provider",
     "website": "https://uncensuredai.com",
-    "state": "Not tried yet",
+    "state": "Pull request open",
     "issue": null
   },
   {
@@ -1974,14 +1894,6 @@
     "website": "https://unrestricted.sh",
     "state": "Logo wanted",
     "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/26"
-  },
-  {
-    "slug": "uplinkswitch",
-    "name": "UplinkSwitch",
-    "category": "gateway",
-    "website": "https://uplinkswitch.ai",
-    "state": "Not tried yet",
-    "issue": null
   },
   {
     "slug": "vancine",
@@ -2004,14 +1916,6 @@
     "name": "Vispark",
     "category": "provider",
     "website": "https://lab.vispark.in",
-    "state": "Not tried yet",
-    "issue": null
-  },
-  {
-    "slug": "vivgrid",
-    "name": "Vivgrid",
-    "category": "provider",
-    "website": "https://docs.vivgrid.com",
     "state": "Not tried yet",
     "issue": null
   },
